@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-11-23T05:08:14+05:30",
- "sessions_archived": 1245,
+ "generated_at": "2026-11-29T19:23:53+05:30",
+ "sessions_archived": 1249,
  "first_session": "2021-11-15",
- "last_session": "2026-11-20",
+ "last_session": "2026-11-27",
  "cross_check": {
   "symbols": 50,
-  "sessions_compared": 59417,
-  "agree_within_0_1_pct": 99.31,
+  "sessions_compared": 59617,
+  "agree_within_0_1_pct": 99.312,
   "disagreements_over_0_5_pct": 53,
   "missing_in_yahoo": 292,
   "missing_in_nse": 0
