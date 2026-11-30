@@ -1,20 +1,20 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-11-30T08:08:03+05:30",
+ "generated_at": "2026-11-30T14:33:39+05:30",
  "as_of": "2026-11-27",
  "trained": {
   "week": "2026-11-30",
-  "rows": 109599,
-  "from": "2017-09-15",
+  "rows": 109511,
+  "from": "2017-09-19",
   "to": "2026-11-27",
   "up_share": 0.5072
  },
  "next_training": "2026-12-07",
  "blend_weights": {
   "simple": 0.0,
-  "logistic": 0.4677,
-  "trees": 0.5531
+  "logistic": 0.5317,
+  "trees": 0.4937
  },
  "window_sessions": 250,
  "sources": {
@@ -26,21 +26,21 @@
   },
   "logistic": {
    "n": 12500,
-   "hit": 0.5554,
-   "brier": 0.24626,
+   "hit": 0.5548,
+   "brier": 0.24627,
    "skill_vs_coin": 0.0149
   },
   "trees": {
    "n": 12500,
-   "hit": 0.541,
-   "brier": 0.24607,
-   "skill_vs_coin": 0.0157
+   "hit": 0.5399,
+   "brier": 0.2463,
+   "skill_vs_coin": 0.0148
   },
   "blend": {
    "n": 12500,
-   "hit": 0.5508,
-   "brier": 0.24569,
-   "skill_vs_coin": 0.0172
+   "hit": 0.5514,
+   "brier": 0.24582,
+   "skill_vs_coin": 0.0167
   }
  },
  "top_weights": [
@@ -52,12 +52,12 @@
   {
    "feature": "roc21_u",
    "label": "1-month move",
-   "weight": 0.1015
+   "weight": 0.1022
   },
   {
    "feature": "rsi",
    "label": "RSI",
-   "weight": -0.0974
+   "weight": -0.0997
   },
   {
    "feature": "x_beta",
@@ -67,32 +67,32 @@
   {
    "feature": "d20_u",
    "label": "Distance from 20-day average",
-   "weight": -0.0592
+   "weight": -0.0584
   },
   {
    "feature": "ret_u",
    "label": "Previous day's move",
-   "weight": -0.0452
+   "weight": -0.0449
   },
   {
    "feature": "clv",
    "label": "Where the previous day closed inside its range",
-   "weight": -0.032
+   "weight": -0.0323
   },
   {
    "feature": "d50_u",
    "label": "Distance from 50-day average",
-   "weight": -0.0283
+   "weight": -0.0279
   },
   {
    "feature": "roc5_u",
    "label": "5-day move",
-   "weight": 0.0253
+   "weight": 0.0255
   },
   {
    "feature": "adv",
    "label": "Market breadth (advancers)",
-   "weight": 0.0245
+   "weight": 0.0244
   }
  ],
  "history": [
@@ -144,25 +144,25 @@
   },
   {
    "week": "2026-11-30",
-   "rows": 109599,
+   "rows": 109511,
    "trained_to": "2026-11-27",
    "weights": {
     "simple": 0.0,
-    "logistic": 0.4677,
-    "trees": 0.5531
+    "logistic": 0.5317,
+    "trees": 0.4937
    },
    "window_sessions": 250,
    "hit": {
     "simple": 0.5556,
-    "logistic": 0.5554,
-    "trees": 0.541,
-    "blend": 0.5508
+    "logistic": 0.5548,
+    "trees": 0.5399,
+    "blend": 0.5514
    },
    "skill": {
     "simple": 0.0105,
     "logistic": 0.0149,
-    "trees": 0.0157,
-    "blend": 0.0172
+    "trees": 0.0148,
+    "blend": 0.0167
    }
   }
  ],
