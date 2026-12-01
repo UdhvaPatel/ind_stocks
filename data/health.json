@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T23:40:58+05:30",
+ "generated_at": "2026-12-02T01:04:27+05:30",
  "jobs": {
   "weekly": {
    "last_finished": "2026-11-29T19:24:10+05:30"
   },
   "premarket": {
-   "last_finished": "2026-12-01T23:40:58+05:30"
+   "last_finished": "2026-12-02T01:04:27+05:30"
   },
   "eod": {
    "last_finished": "2026-12-01T18:39:11+05:30"
@@ -18,7 +18,7 @@
  },
  "last_eod_date": "2026-12-01",
  "plan_for_date": "2026-12-02",
- "plan_status": "draft",
+ "plan_status": "scored",
  "pipeline_status": "ok",
  "vault_token": {
   "expires": null
