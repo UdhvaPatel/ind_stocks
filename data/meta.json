@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-07T15:24:31+05:30",
- "last_eod_date": "2026-12-04",
- "plan_for_date": "2026-12-07",
- "plan_status": "scored",
+ "generated_at": "2026-12-07T16:06:55+05:30",
+ "last_eod_date": "2026-12-07",
+ "plan_for_date": "2026-12-08",
+ "plan_status": "draft",
  "result_date": "2026-12-04",
  "today_ist": "2026-12-07",
  "today_is_session": true,
  "upcoming_sessions": [
-  "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "pipeline_status": "ok",
  "message": null,
