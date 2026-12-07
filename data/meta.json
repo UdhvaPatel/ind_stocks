@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-07T16:06:55+05:30",
+ "generated_at": "2026-12-07T17:17:00+05:30",
  "last_eod_date": "2026-12-07",
  "plan_for_date": "2026-12-08",
  "plan_status": "draft",
- "result_date": "2026-12-04",
+ "result_date": "2026-12-07",
  "today_ist": "2026-12-07",
  "today_is_session": true,
  "upcoming_sessions": [
@@ -18,10 +18,10 @@
  "sources": {
   "nse": {
    "counts": {
-    "saved": 0,
+    "saved": 1,
     "exists": 0,
     "closed": 0,
-    "pending": 1,
+    "pending": 0,
     "error": 0,
     "missing": 0
    },
