@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-09T06:07:30+05:30",
+ "generated_at": "2026-12-09T06:33:01+05:30",
  "last_eod_date": "2026-12-08",
  "plan_for_date": "2026-12-09",
  "plan_status": "scored",
@@ -30,6 +30,12 @@
   "yahoo": {
    "ok": 60,
    "failed": []
+  },
+  "bars5m": {
+   "saved": [
+    "2026-12-08"
+   ],
+   "failed_symbols": []
   }
  },
  "session": {
