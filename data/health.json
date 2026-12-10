@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T18:39:08+05:30",
+ "generated_at": "2026-12-10T20:25:04+05:30",
  "jobs": {
   "weekly": {
    "last_finished": "2026-12-06T19:35:48+05:30"
   },
   "premarket": {
-   "last_finished": "2026-12-10T08:08:05+05:30"
+   "last_finished": "2026-12-10T20:25:04+05:30"
   },
   "eod": {
    "last_finished": "2026-12-10T18:39:08+05:30"
@@ -14,8 +14,7 @@
  },
  "sources": {
   "nse": "ok",
-  "yahoo": "ok",
-  "bars5m": "ok"
+  "yahoo": "ok"
  },
  "last_eod_date": "2026-12-10",
  "plan_for_date": "2026-12-11",
