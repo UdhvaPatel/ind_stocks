@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T13:47:53+05:30",
+ "generated_at": "2026-12-11T18:39:13+05:30",
  "jobs": {
   "weekly": {
    "last_finished": "2026-12-06T19:35:48+05:30"
@@ -9,7 +9,7 @@
    "last_finished": "2026-12-11T08:07:50+05:30"
   },
   "eod": {
-   "last_finished": "2026-12-11T13:47:53+05:30"
+   "last_finished": "2026-12-11T18:39:13+05:30"
   }
  },
  "sources": {
@@ -17,9 +17,9 @@
   "yahoo": "ok",
   "bars5m": "ok"
  },
- "last_eod_date": "2026-12-10",
- "plan_for_date": "2026-12-11",
- "plan_status": "scored",
+ "last_eod_date": "2026-12-11",
+ "plan_for_date": "2026-12-14",
+ "plan_status": "draft",
  "pipeline_status": "ok",
  "vault_token": {
   "expires": null
