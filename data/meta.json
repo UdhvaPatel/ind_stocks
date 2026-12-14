@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-14T01:09:34+05:30",
+ "generated_at": "2026-12-14T06:08:06+05:30",
  "last_eod_date": "2026-12-11",
  "plan_for_date": "2026-12-14",
- "plan_status": "draft",
+ "plan_status": "scored",
  "result_date": "2026-12-11",
  "today_ist": "2026-12-14",
  "today_is_session": true,
