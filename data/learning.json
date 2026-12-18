@@ -1,98 +1,98 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-18T13:59:05+05:30",
- "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T18:38:44+05:30",
+ "as_of": "2026-12-18",
  "trained": {
-  "week": "2026-12-14",
-  "rows": 109439,
+  "week": "2026-12-21",
+  "rows": 109689,
   "from": "2017-10-09",
-  "to": "2026-12-11",
-  "up_share": 0.5073
+  "to": "2026-12-18",
+  "up_share": 0.5071
  },
- "next_training": "2026-12-21",
+ "next_training": "2026-12-28",
  "blend_weights": {
   "simple": 0.0,
   "logistic": 0.3887,
-  "trees": 0.5959
+  "trees": 0.602
  },
  "window_sessions": 250,
  "sources": {
   "simple": {
    "n": 12500,
-   "hit": 0.549,
-   "brier": 0.24783,
-   "skill_vs_coin": 0.0087
+   "hit": 0.5494,
+   "brier": 0.24774,
+   "skill_vs_coin": 0.009
   },
   "logistic": {
    "n": 12500,
-   "hit": 0.5514,
-   "brier": 0.2467,
-   "skill_vs_coin": 0.0132
+   "hit": 0.5517,
+   "brier": 0.24665,
+   "skill_vs_coin": 0.0134
   },
   "trees": {
    "n": 12500,
-   "hit": 0.5379,
-   "brier": 0.24634,
-   "skill_vs_coin": 0.0146
+   "hit": 0.5383,
+   "brier": 0.24627,
+   "skill_vs_coin": 0.0149
   },
   "blend": {
    "n": 12500,
-   "hit": 0.5436,
-   "brier": 0.24604,
-   "skill_vs_coin": 0.0158
+   "hit": 0.5439,
+   "brier": 0.24598,
+   "skill_vs_coin": 0.0161
   }
  },
  "top_weights": [
   {
    "feature": "x",
    "label": "Overnight US move",
-   "weight": 0.1256
+   "weight": 0.127
   },
   {
    "feature": "roc21_u",
    "label": "1-month move",
-   "weight": 0.1037
+   "weight": 0.1041
   },
   {
    "feature": "rsi",
    "label": "RSI",
-   "weight": -0.1007
+   "weight": -0.0949
   },
   {
    "feature": "x_beta",
    "label": "Overnight US move x stock beta",
-   "weight": 0.0926
+   "weight": 0.0914
   },
   {
    "feature": "d20_u",
    "label": "Distance from 20-day average",
-   "weight": -0.055
+   "weight": -0.0578
   },
   {
    "feature": "ret_u",
    "label": "Previous day's move",
-   "weight": -0.0434
+   "weight": -0.0431
   },
   {
    "feature": "clv",
    "label": "Where the previous day closed inside its range",
-   "weight": -0.0349
+   "weight": -0.0355
   },
   {
    "feature": "d50_u",
    "label": "Distance from 50-day average",
-   "weight": -0.0295
+   "weight": -0.0332
   },
   {
    "feature": "adv",
    "label": "Market breadth (advancers)",
-   "weight": 0.0249
+   "weight": 0.0254
   },
   {
    "feature": "vixrank",
    "label": "India VIX level (percentile)",
-   "weight": 0.0225
+   "weight": 0.0223
   }
  ],
  "history": [
@@ -209,6 +209,29 @@
     "logistic": 0.0132,
     "trees": 0.0146,
     "blend": 0.0158
+   }
+  },
+  {
+   "week": "2026-12-21",
+   "rows": 109689,
+   "trained_to": "2026-12-18",
+   "weights": {
+    "simple": 0.0,
+    "logistic": 0.3887,
+    "trees": 0.602
+   },
+   "window_sessions": 250,
+   "hit": {
+    "simple": 0.5494,
+    "logistic": 0.5517,
+    "trees": 0.5383,
+    "blend": 0.5439
+   },
+   "skill": {
+    "simple": 0.009,
+    "logistic": 0.0134,
+    "trees": 0.0149,
+    "blend": 0.0161
    }
   }
  ],
