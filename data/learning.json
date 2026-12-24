@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-23T18:38:55+05:30",
+ "generated_at": "2026-12-24T06:08:15+05:30",
  "as_of": "2026-12-23",
  "trained": {
   "week": "2026-12-21",
@@ -13,28 +13,28 @@
  "next_training": "2026-12-28",
  "blend_weights": {
   "simple": 0.0,
-  "logistic": 0.3269,
-  "trees": 0.6665
+  "logistic": 0.3244,
+  "trees": 0.6685
  },
  "window_sessions": 250,
  "sources": {
   "simple": {
    "n": 12500,
-   "hit": 0.5473,
-   "brier": 0.24784,
+   "hit": 0.5476,
+   "brier": 0.24785,
    "skill_vs_coin": 0.0086
   },
   "logistic": {
    "n": 12500,
-   "hit": 0.5508,
-   "brier": 0.24669,
+   "hit": 0.5506,
+   "brier": 0.2467,
    "skill_vs_coin": 0.0132
   },
   "trees": {
    "n": 12500,
-   "hit": 0.5377,
+   "hit": 0.5376,
    "brier": 0.24606,
-   "skill_vs_coin": 0.0157
+   "skill_vs_coin": 0.0158
   },
   "blend": {
    "n": 12500,
@@ -217,20 +217,20 @@
    "trained_to": "2026-12-18",
    "weights": {
     "simple": 0.0,
-    "logistic": 0.3269,
-    "trees": 0.6665
+    "logistic": 0.3244,
+    "trees": 0.6685
    },
    "window_sessions": 250,
    "hit": {
-    "simple": 0.5473,
-    "logistic": 0.5508,
-    "trees": 0.5377,
+    "simple": 0.5476,
+    "logistic": 0.5506,
+    "trees": 0.5376,
     "blend": 0.5422
    },
    "skill": {
     "simple": 0.0086,
     "logistic": 0.0132,
-    "trees": 0.0157,
+    "trees": 0.0158,
     "blend": 0.0166
    }
   }
