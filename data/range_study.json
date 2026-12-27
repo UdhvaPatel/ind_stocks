@@ -1,35 +1,35 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-20T16:03:27+05:30",
+ "generated_at": "2026-12-27T17:03:43+05:30",
  "preregistered": "2026-11-21",
  "rule": "adopt only with walk-forward coverage 89-91%, live coverage 87-93% on at least 40 verified sessions, and a better interval score whose day-clustered 95% interval excludes zero",
- "rows": 3999,
- "sessions": 80,
- "live_sessions": 17,
+ "rows": 4199,
+ "sessions": 84,
+ "live_sessions": 21,
  "current": {
-  "coverage": 0.8787,
-  "avg_width": 5.174,
-  "score": 8.202,
-  "coverage_20d": 0.9109,
-  "width_20d": 5.578
+  "coverage": 0.8809,
+  "avg_width": 5.186,
+  "score": 8.127,
+  "coverage_20d": 0.9219,
+  "width_20d": 5.555
  },
  "challenger": {
-  "coverage": 0.8982,
-  "avg_width": 5.766,
-  "score": 8.407,
-  "coverage_live": 0.9164
+  "coverage": 0.8985,
+  "avg_width": 5.721,
+  "score": 8.318,
+  "coverage_live": 0.9152
  },
  "score_difference": {
-  "n": 3999,
-  "days": 80,
-  "mean": 0.2055,
+  "n": 4199,
+  "days": 84,
+  "mean": 0.1906,
   "ci": [
-   0.0642,
-   0.3445
+   0.0539,
+   0.3234
   ],
   "too_early": false
  },
  "ready": false,
- "decision": "keep the current range: only 17 of 40 verified live sessions so far; the challenger scores worse (interval score +0.21, 95% interval +0.06 to +0.34; above zero means worse)"
+ "decision": "keep the current range: only 21 of 40 verified live sessions so far; the challenger scores worse (interval score +0.19, 95% interval +0.05 to +0.32; above zero means worse)"
 }
