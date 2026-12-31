@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "model_version": "1.0.0",
- "generated_at": "2026-12-30T18:39:13+05:30",
+ "generated_at": "2026-12-31T06:08:04+05:30",
  "as_of": "2026-12-30",
  "trained": {
   "week": "2026-12-28",
@@ -20,8 +20,8 @@
  "sources": {
   "simple": {
    "n": 12500,
-   "hit": 0.5458,
-   "brier": 0.24809,
+   "hit": 0.5456,
+   "brier": 0.24808,
    "skill_vs_coin": 0.0077
   },
   "logistic": {
@@ -245,7 +245,7 @@
    },
    "window_sessions": 250,
    "hit": {
-    "simple": 0.5458,
+    "simple": 0.5456,
     "logistic": 0.549,
     "trees": 0.5312,
     "blend": 0.5422
