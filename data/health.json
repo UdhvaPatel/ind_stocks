@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T06:08:18+05:30",
+ "generated_at": "2027-01-01T07:08:06+05:30",
  "jobs": {
   "weekly": {
    "last_finished": "2026-12-27T17:03:51+05:30"
   },
   "premarket": {
-   "last_finished": "2027-01-01T06:08:18+05:30"
+   "last_finished": "2027-01-01T07:08:06+05:30"
   },
   "eod": {
    "last_finished": "2026-12-31T18:38:15+05:30"
